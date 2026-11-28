@@ -1082,11 +1082,11 @@
 <div id="master-panel">
   <a class="master-btn" data-url="https://debeatzgh1.github.io/firebase-front-end-components/">Widget</a>
 
-  <a class="master-btn" data-url="https://debeatzgh1.github.io/ai-chat/</a>
+  <a class="master-btn" data-url="https://debeatzgh1.github.io/ai-chat/"Chat</a>
 
-  <a class="master-btn" data-url="https://debeatzgh1.github.io/Blogger-sign-up-button-/</a>
+  <a class="master-btn" data-url="https://debeatzgh1.github.io/Blogger-sign-up-button-/"Search</a>
 
-  <a class="master-btn" data-url="https://bit.ly/m/Global-Agency-">Build</a>
+  <a class="master-btn" data-url="https://debeatzgh1.github.io/Digital-Creator-s-Essential-Guides-Tools/">Build</a>
 
   <a class="master-btn" data-url="https://debeatzgh1.github.io/Blogger-iframe-embed-generator/">Iframe Generator</a>
 </div>
