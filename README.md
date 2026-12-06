@@ -375,7 +375,7 @@
                     <div class="glass p-10 rounded-[3rem] border-t-2 border-cyan-500">
                         <h3 class="text-2xl font-bold mb-4">Central Dashboard</h3>
                         <p class="text-slate-400 text-sm mb-8">Access the primary node for navigation and tools.</p>
-                        <button onclick="openView('https://debeatzgh1.github.io/Home-/')" class="w-full bg-cyan-500 text-black py-4 rounded-xl font-black text-xs">LAUNCH MODULE</button>
+                        <button onclick="openView('https://debeatzgh1.github.io/AI-Tech-Mastery-Hub-/')" class="w-full bg-cyan-500 text-black py-4 rounded-xl font-black text-xs">LAUNCH MODULE</button>
                     </div>
                 </div>
             </div>
