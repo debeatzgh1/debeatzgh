@@ -7,11 +7,11 @@
             <span style="width: 10px; height: 10px; border-radius: 50%; background: #ef4444; display: inline-block;"></span>
             <span style="width: 10px; height: 10px; border-radius: 50%; background: #eab308; display: inline-block;"></span>
             <span style="width: 10px; height: 10px; border-radius: 50%; background: #22c55e; display: inline-block;"></span>
-            <span style="font-size: 13px; font-weight: 600; color: #475569; margin-left: 10px;">Workspace Viewport | DeBeatzGH</span>
+            <span style="font-size: 13px; font-weight: 600; color: #475569; margin-left: 10px;">Workspace Viewport | </span>
         </div>
         <div>
             <a href="https://debeatzgh.wordpress.com/?page_id=1511" target="_blank" style="font-size: 12px; font-weight: 600; color: #2563eb; text-decoration: none; padding: 6px 12px; border-radius: 6px; background: #eff6ff; transition: all 0.2s;" onmouseover="this.style.background='#dbeafe'" onmouseout="this.style.background='#eff6ff'">
-                Open Native Page <span style="font-size: 10px; margin-left: 2px;">↗</span>
+                Open Native <span style="font-size: 10px; margin-left: 2px;">↗</span>
             </a>
         </div>
     </div>
@@ -27,7 +27,7 @@
         <!-- Embedded Frame Target Node -->
         <iframe 
             src="https://beatzde4.blogspot.com/p/html-script-description-three-pages.html" 
-            style="width: 100%; height: 100%; border: none; opacity: 0; transition: opacity 0.3s ease;" 
+            style="width: 100%; height: 60%; border: none; opacity: 0; transition: opacity 0.3s ease;" 
             allow="geolocation; microphone; camera; midi; encrypted-media;"
             sandbox="allow-forms allow-modals allow-popups allow-scripts allow-same-origin allow-top-navigation-by-user-activation"
             onload="document.getElementById('dbz-embed-loader').style.display='none'; this.style.opacity='1';">
